@@ -1,0 +1,90 @@
+body{
+    background-image: url("echangeur\ 1.jpg");
+    background-repeat: no-repeat;
+    background-size:cover ;
+    background-position: center 20%;
+    min-height: 100vh;
+    width: 100%;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.entete{
+    background-color: rgba(248, 244, 244, 0.4);
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    top: 0%;
+    bottom: auto;
+    width: 100%;
+    height: 10%;
+    position: absolute;
+}
+
+.entete img {
+    height: 100%;
+    width: 6%;
+    margin-left: 10%;
+    margin-right: auto;
+}
+
+.entext{
+    display:flex;
+    flex-direction: row;
+    gap: 7%;
+    margin-right: 10%;
+    margin-left: auto;
+    font-size: 60%;
+   
+    
+}
+.entext a{
+     color: aliceblue;
+    text-decoration: none;
+}
+
+
+.ecrit{
+    text-align: center;
+    padding: 15px;
+    background-color: rgba(97, 97, 97, 0.4);
+    backdrop-filter: blur(3px);
+    color:rgb(238, 230, 237) ;
+    font-weight: bolder ;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 254, 254, 0.8);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 45%;
+
+  }
+.ecrit h3 {
+    font-size: xx-large;
+    color: rgb(253, 251, 255);
+}  
+
+.ecrit button{
+    width:20% ;
+    height: 10%;
+}
+
+.bas{
+    position: absolute;
+    bottom: 5%;
+    top:auto;
+    width: 30%;
+    display: flex;
+    flex-direction:row ;
+    left: 35%;
+    justify-content: center;
+    align-items: center;
+    background-color: aliceblue;
+}
+
+.bas img {
+    height: 80px;
+    width: auto;
+    object-fit: contain;
+}
+    

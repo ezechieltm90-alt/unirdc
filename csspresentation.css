@@ -1,0 +1,69 @@
+body{
+    background-color: rgb(247, 249, 250);
+}
+.debut{
+    background: linear-gradient(to right,rgb(114, 209, 216),rgb(80, 80, 235));
+    top:0%;
+    bottom: auto;
+    position:absolute;
+    width: 100%;
+    height: 10%;
+    color:aliceblue;
+
+
+}
+.donnehaut{
+    background-color: rgb(8, 119, 223);
+    margin-top: 50px;
+    width: 100%;
+    box-sizing: border-box;
+    margin-right: 0%;
+    
+        
+}
+.ecritt{
+    display: flex;
+    flex-direction: row;
+    left: auto;
+    right: 5%;
+    position:fixed;
+    top:0%;
+    bottom: auto;
+    gap: 10px;
+    font-size: 9px;
+}
+.ecritt a {
+    text-decoration: none;
+    color:aliceblue;
+}
+.donnehautT{
+    display: flex;
+    justify-content: center;
+    gap: 5px;
+    color: aliceblue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    
+
+}
+strong{
+    color:yellow;
+}
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+form input{
+    width: 40%;
+}
+form button{
+    border-radius: 15px;
+    border:1px solid rgb(246, 247, 233) ;
+
+}
+.imglogo{
+    margin-top: 10ch;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
