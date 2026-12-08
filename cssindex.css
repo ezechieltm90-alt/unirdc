@@ -1,3 +1,7 @@
+*{
+    box-sizing: border-box;
+}
+
 body{
     background-image: url("echangeur\ 1.jpg");
     background-repeat: no-repeat;
@@ -6,9 +10,11 @@ body{
     min-height: 100vh;
     width: 100%;
     margin: 0;
-    display: flex;
     justify-content: center;
     align-items: center;
+    overflow-x: hidden;
+    display: flex;
+    flex-direction: column;
 }
 .entete{
     background-color: rgba(248, 244, 244, 0.4);
@@ -24,10 +30,11 @@ body{
 }
 
 .entete img {
-    height: 100%;
-    width: 6%;
+    height: 36px;
+    width: auto;
     margin-left: 10%;
     margin-right: auto;
+    flex-shrink: 0;
 }
 
 .entext{
@@ -43,6 +50,9 @@ body{
 .entext a{
      color: aliceblue;
     text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+
 }
 
 
@@ -55,36 +65,60 @@ body{
     font-weight: bolder ;
     border-radius: 10px;
     border: 1px solid rgba(255, 254, 254, 0.8);
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-    width: 45%;
+    width: 90%;
+ }
 
-  }
 .ecrit h3 {
-    font-size: xx-large;
+    font-size: 24px;
     color: rgb(253, 251, 255);
-}  
+    font-weight: bold;
+}
+
+.ecrit p {
+    font-size: 15px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
 
 .ecrit button{
-    width:20% ;
+    width:40%;
     height: 10%;
+    font-size: 18px;
+    cursor: pointer;
 }
 
 .bas{
     position: absolute;
     bottom: 5%;
     top:auto;
-    width: 30%;
+    width: 90%;
+    max-width: 520px;
     display: flex;
     flex-direction:row ;
-    left: 35%;
     justify-content: center;
     align-items: center;
-    background-color: aliceblue;
+    background-color: rgba(240, 248, 255, 0.9);
+    border-radius: 10px;
+    gap:3px;
 }
 
 .bas img {
-    height: 80px;
+    height: 60px;
     width: auto;
     object-fit: contain;
+    max-width: 100%;
+}
+
+@media (min-width: 768px) {
+    .ecrit button {
+        width: 12% ;
+    }
+    .ecrit{
+        width:60%;
+    }
+    .entete img {
+        height: 85px;
+        width:70px;
+    }
+    
 }
     

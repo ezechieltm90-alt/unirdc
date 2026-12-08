@@ -1,26 +1,63 @@
+*{
+    box-sizing: border-box;
+}
+
 body{
     background-color: rgb(247, 249, 250);
 }
 .debut{
-    background: linear-gradient(to right,rgb(114, 209, 216),rgb(80, 80, 235));
+    background: rgb(247, 247, 247) ;
     top:0%;
     bottom: auto;
-    position:absolute;
+    position:fixed;
     width: 100%;
     height: 10%;
-    color:aliceblue;
+    color:rgb(8, 8, 8);
+    border-radius: 10px;
+    border-bottom: 1px solid rgba(8, 8, 8,0.4);
 
 
 }
-.donnehaut{
-    background-color: rgb(8, 119, 223);
-    margin-top: 50px;
+.donnehaut img {
     width: 100%;
-    box-sizing: border-box;
-    margin-right: 0%;
-    
-        
+    height: auto;
+    border-radius: 6%;
+    }
+.donnehaut .dontext h3 {
+    font-size: 24px;
+    padding: 1px  5px ;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
 }
+
+.donnehaut .dontext p {
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+}
+
+.donnehaut .dontext2 form {
+    width: 90%;
+    max-width: 90%;
+    display: flex;
+    flex-direction: column;
+    gap:5px;
+    margin: 20px;
+}
+.donnehaut .dontext2 input{
+    height: 40px;
+}
+.donnehaut .dontext2 button{
+    background: rgb(25, 176, 236);
+    color: rgb(235, 238, 241);
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    height: 30px;
+    border:none ;
+}
+.donnehaut .dontext2 {
+    background-color: rgba(100, 99, 99, 0.2);
+}
+
+
 .ecritt{
     display: flex;
     flex-direction: row;
@@ -31,39 +68,33 @@ body{
     bottom: auto;
     gap: 10px;
     font-size: 9px;
+    
 }
 .ecritt a {
     text-decoration: none;
-    color:aliceblue;
+    color:rgb(19, 114, 197);
 }
-.donnehautT{
-    display: flex;
-    justify-content: center;
-    gap: 5px;
-    color: aliceblue;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    
 
-}
-strong{
-    color:yellow;
-}
-form{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    
-}
-form input{
-    width: 40%;
-}
-form button{
-    border-radius: 15px;
-    border:1px solid rgb(246, 247, 233) ;
 
-}
-.imglogo{
-    margin-top: 10ch;
+
+
+
+.liste-universites{
+    margin-top: 10;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: 1fr;
+}
+.carte-univ {
+    margin: 3px;
+    display:flex;
+    flex-direction: row;
+    align-items: center;
+    gap:10px;
+    text-decoration: none;
+    background-color:rgba(72, 73, 73, 0.3);
+}
+.infos-univ{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
 }
